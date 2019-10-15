@@ -5,4 +5,4 @@ The project is a work in progress. Therefore I decided to use wiki as documentat
 Use at your own risk.
 
 
-* [Usage](/usage.html)
+* [Usage](./usage.html)
