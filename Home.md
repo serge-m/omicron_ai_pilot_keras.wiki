@@ -6,4 +6,4 @@ Use at your own risk.
 
 
 * [Usage](./Usage)
-* [Training AI driver](./Training-AI-Driver)
+* [Training AI driver](./Training-AI-driver)
