@@ -15,4 +15,7 @@ Install dependencies:
 pip install -U pandas opencv-python pyyaml pycrypto rospkg gnupg
 ```
 
-
+For each rosbag run converter
+```
+./extract_from_rosbag.py -rb PATH_TO_ROSBAG -d OUTPUT_DIRECTORY
+```
