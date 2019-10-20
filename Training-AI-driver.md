@@ -19,3 +19,8 @@ For each rosbag run converter
 ```
 ./extract_from_rosbag.py -rb PATH_TO_ROSBAG -d OUTPUT_DIRECTORY
 ```
+
+
+## Training neural network
+use train_nn.ipynb for data preprocessing and network training.
+Probably python3 is required.
