@@ -1,7 +1,9 @@
-1. [Collecting data](#collecting_data)
+1. [Collecting data](#collecting-data)
 2. [Preprocessing](#preprocessing) - converting data from rosbag to CSVs + images
-3. [Training neural network]()
+3. [Training neural network](#training-neural-network)
 
+## Collecting data 
+TODO
 
 ## Preprocessing
 Create and activate python2 virtual environment:
