@@ -1,6 +1,6 @@
 # How to start the node
 
-The node is intended to be running in a bundle with other nodes. See the root robocar project for details
+The node is intended to be running in a bundle with other nodes. See the [root robocar project](https://github.com/serge-m/sergem_robocar) for details
 
 # How to start standalone node
 
